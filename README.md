@@ -7,4 +7,5 @@ Learning Kotlin<br>📍Munich<br>Student
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=jonasmannchen&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/V8X12C8D30)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
