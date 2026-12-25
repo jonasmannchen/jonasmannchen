@@ -1,5 +1,6 @@
 # 💫 About Me:
-Learning Kotlin<br>📍Munich<br>Student Sometimes Vibecoding :(
+Learning Kotlin<br>📍Munich<br>Student  
+Sometimes Vibecoding :(
 
 
 # 💻 Tech Stack:
